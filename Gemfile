@@ -6,4 +6,5 @@ gem "jekyll-include-cache"
 gem "just-the-docs"
 gem "jekyll-github-metadata"
 gem "jekyll-sitemap"
+gem "rouge"
 
