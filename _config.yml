@@ -28,13 +28,17 @@ plugins:
   - jekyll-seo-tag
 
 remote_theme: just-the-docs/just-the-docs
-markdown: kramdown
 permalink: pretty
 
+
+
 # Syntax highlighting settings
+
+markdown: kramdown
+highlighter: rouge
 kramdown:
-  syntax_highlighter: rouge
   syntax_highlighter_opts:
+    css_class: 'highlight'
     block:
       line_numbers: false
       start_line: 1
