@@ -10,7 +10,9 @@ Technical Writing Samples
 
 ## Contents
 
-1. [Using Multi-channel EXR files in Adobe After Effects 2005](docs/aces_workflow)
+1. [Deploying a Remote VFX Workstation on AWS](docs/aws_workstation)
+
+2. [Using Multi-channel EXR files in Adobe After Effects 2005](docs/aces_workflow)
 
 ---
 
